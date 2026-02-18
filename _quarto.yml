@@ -1,0 +1,19 @@
+title: Template repository for my slides
+subtitle: Hope yu enjoy it
+institute: Institut de Recerca Sant Joan de Déu (IRSJD)
+
+format:
+  revealjs: 
+    scrollable: true
+    slide-number: true
+    progress: true
+  
+css: style.scss
+bibliography: bibliography.bib
+
+echo: false
+warning: false
+error: false
+
+footnotes-hover: false
+citation-location: margin

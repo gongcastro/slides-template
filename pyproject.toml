@@ -1,0 +1,12 @@
+[project]
+name = "slides-template"
+version = "0.1.0"
+description = "A template repository for my slides."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipython>=9.10.0",
+    "jupyter>=1.1.1",
+    "quarto>=0.1.0",
+]
+

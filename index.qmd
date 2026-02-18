@@ -1,0 +1,194 @@
+```{python}
+# | label: setup
+from pathlib import Path
+from IPython import display
+```
+
+# Introduction
+
+This is an introduction
+
+## A first slide
+
+Lorem ipsum dolor sit amet, consectetur [adipiscing]{style="background-color: #e3e1e1;"} elit. Etiam euismod ligula est, a mollis nulla porta id.
+
+<br>
+
+Aliquam sem justo, laoreet varius orci eget, mollis [molestie]{style="background-color: #000000;color: #ffffff"} diam. Donec mattis nec velit a pellentesque.^[@nash1950equilibrium]
+
+## A second slide
+
+* Duis dictum at neque non tempor. Curabitur vel convallis augue, nec vestibulum diam^[@nash1950equilibrium].
+* Pellentesque volutpat dolor posuere, elementum quam in, maximus nibh. Maecenas at maximus dolor.
+
+## A third slide
+
+1) Aenean mi nunc, **tristique vitae accumsan sit amet**, accumsan at massa.
+2) Pellentesque libero urna, sodales quis *gravida* a, egestas non libero.
+3) Donec nulla diam, dictum id interdum nec, ~~suscipit~~   quis orci.
+    + Donec eget posuere ligula. Nam vel elementum orci, sit amet malesuada odio.
+        - Maecenas aliquam urna id interdum facilisis. 
+
+# Second section
+
+## A table!
+
+|A     |B     | C   | D   |
+|------|:----:|:---:|:---:|
+| a    |      |     |     |
+| ab   | ab   |     |     |
+| abc  | abc  |abc  |     |
+| abcd | abcd |abcd |abcd |
+: This is a table caption. {tbl-colwidths="[5,25, 10, 50]"}
+
+## Some code
+
+```python
+def fibonacci():          # <1>
+    a, b = 0, 1           # <2>
+    while 1:
+        yield a
+        a, b = b, a + b
+```
+1. First line of code
+2. Second line of code
+
+## Third headers now
+
+### A quote
+
+> Phasellus posuere placerat erat eget elementum. Sed aliquet arcu bibendum elit bibendum tincidunt. Vivamus id ornare nibh, et tristique turpis. Nulla facilisi.
+
+### A definition
+
+Definition
+: Proin mi est, egestas id urna vitae, efficitur sollicitudin risus. Suspendisse potenti.
+
+
+## A box (incremental) {.incremental}
+
+If you click~subscript~, a box will appear^superscript^.
+
+
+::: box
+Is MOP a mechanism for detecting syllables at birth?
+
+**Are newborns sensitive to violations of the MOP?
+**
+:::
+
+# Third section
+
+## Some columns
+
+::: columns
+:::: column
+Aenean eu enim cursus, porttitor mi gravida, bibendum justo. Morbi hendrerit eu ipsum quis porttitor.
+::::
+:::: column
+Praesent in neque sed lacus sollicitudin porta. Sed semper, tellus non aliquet posuere, neque mi pretium libero, vel pretium sem est id lorem
+::::
+:::
+
+## Tasks
+
+- [ ] Task 1
+- [x] Task 2
+
+## Interrupting a list
+
+(@)  A list whose numbering
+
+continues after
+
+(@)  an interruption
+
+## Starting a new list
+
+::: {}
+1. A list
+:::
+
+::: {}
+1. Followed by another list
+:::
+
+## Footnotes
+
+Here is a footnote reference,[^1] and another.[^longnote]
+
+[^1]: Here is the footnote.
+
+[^longnote]: Here's one with multiple blocks.
+
+    Subsequent paragraphs are indented to show that they
+belong to the previous footnote.
+
+        { some.code }
+
+    The whole paragraph can be indented, or just the first
+    line.  In this way, multi-paragraph footnotes work like
+    multi-paragraph list items.
+
+This paragraph won't be part of the note, because it
+isn't indented.
+
+## An equation
+
+::: {.columns}
+::: {.column}
+Nulla eu massa quis sem malesuada ullamcorper @eq-bayes.
+:::
+::: {.column}
+$$
+p(\theta | D) = \frac{p(D|\theta) p(\theta)} {p(D)}
+$$ {#eq-bayes}
+:::
+:::
+
+## A diagram
+
+```{mermaid}
+flowchart LR
+  A[Hard edge] --> B(Round edge)
+  B --> C{Decision}
+  C --> D[Result one]
+  C --> E[Result two]
+```
+
+## A video
+
+{{< video https://www.youtube.com/watch?v=erFcYsC6JaY >}}
+
+## Callout notes
+
+:::{.callout-note}
+Note that there are five types of callouts, including: 
+`note`, `tip`, `warning`, `caution`, and `important`.
+:::
+
+
+## Other formats
+
+[This text is smallcaps]{.smallcaps}
+
+[This text is underlined]{.underline}
+
+[This text is highlighted]{.mark}
+
+## Links
+
+* <https://quarto.org>
+* [Quarto](https://quarto.org)
+
+
+```{python}
+# | label: audio-scream
+display.Audio("sounds/Wilhelm_Scream.wav")
+```
+
+---
+
+![](img/neurodevco-thanks.png){fig-align="center" valign="middle"}
+
+## References
